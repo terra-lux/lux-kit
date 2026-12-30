@@ -12,7 +12,7 @@ Figma Variables ──(export)──▶ tokens/*.json ──(Style Dictionary)�
 ```
 
 ## 배포링크
-http://hj-design-system-storybook.vercel.app/
+https://lux-kit.vercel.app/
 
 
 ## 왜 이런 구조인가
